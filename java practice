@@ -1,0 +1,170 @@
+1.Pascals Triangle
+package patterns;
+
+public class Pascalstriangle {
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 0; row <= n*2; row++){
+            int no_of_cols = row > n ? 2*n - row : row;
+            for(int col = 0; col < no_of_cols; col++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+
+    }
+}
+
+2. Right Triangle
+package patterns;
+public class Righttriangle {
+    public static void main(String[] args) {
+        int a = 5;
+        for (int i = 0; i <= a; i++) {
+            for(int j = 0; j < i; j++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+3.Duplicate number
+  public class array {
+    public static void main(String[] args) {
+        int []arr1={10,20,30};
+        int []arr2={30,40};
+        for(int i=0;i<=arr1.length-1;i++){
+            for(int j=0;j<arr2.length-1;j++){
+                if(arr1[i]==arr2[j]){
+                    System.out.println(arr1[i]);
+                }
+
+            }
+        }
+    }
+}
+
+4.reverse a number in the array
+  public class array {
+    public static void main(String[] args) {
+         int []arr1={1,2,3,4,5,6};
+        for(int i=arr1.length;i>0;i--){
+            System.out.print(i+" ");
+        }
+        }
+    }
+5.Replace
+  public class swap {
+    public static void main(String[] args) {
+        int arr[]={1,2,3,4,6};
+        arr[4]=5;
+        for(int i=0;i<=arr.length-1;i++){
+            System.out.print(arr[i]);
+        }
+        //arr[4]=5;
+        
+    }
+    
+}
+
+6.Armstrong number
+package easyproblems;
+
+public class Amstrongnum {
+    public static void main(String[] args){
+        int n = 153;
+        int original = n, rev = 0;
+        while(n>0){
+            int rem = n % 10;
+            rev = rev + (rem * rem * rem);;
+            n = n/10;
+        }
+        if(original == rev){
+            System.out.println("Amstrong");
+        }
+        else{
+            System.out.println("Not Amstrong");
+        }
+    }
+}
+
+7.Merge two array
+  public class prac {
+    public static void main(String[] args) {
+        int arr1[]={10,20,30,40};
+        int arr2[]={50,60,70,80};
+        int arr[]=new int[arr1.length+arr2.length];
+        for(int i=0;i<=arr1.length;i++){
+            arr[i]=arr1[i];
+        }
+        for(int i=0;i<arr2.length;i++){
+            arr[arr1.length+i]=arr2[i];
+        }
+        for(int num:arr){
+            System.out.println(num);
+        }
+    }
+}
+
+8.Merge two array without duplicates
+  public class duplicate  {
+    public static void main(String[] args) {
+        int[] a = {1, 1, 2};
+        int[] b = {2, 3, 3};
+        int[] c = new int[a.length + b.length];
+        int k = 0;
+
+        
+        for (int i = 0; i < a.length; i++) c[k++] = a[i];
+        for (int i = 0; i < b.length; i++) c[k++] = b[i];
+
+   
+        System.out.print("Merged without duplicates: ");
+        for (int i = 0; i < k; i++) {
+            boolean duplicate = false;
+            for (int j = 0; j < i; j++) {
+                if (c[i] == c[j]) {
+                    duplicate = true;
+                    break;
+                }
+            }
+            if (!duplicate) System.out.print(c[i] + " ");
+        }
+    }
+}
+9.Reverse
+  public class reverse {
+    public static void main(String[] args) {
+        String[] arr = {"tneduts", "ANSP", "ma I"};
+
+        System.out.print("Original Array: ");
+        for (String str : arr) {
+            System.out.print(str + " ");
+        }
+
+        
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = new StringBuilder(arr[i]).reverse().toString();
+        }
+
+        
+        int start = 0, end = arr.length - 1;
+        while (start < end) {
+            String temp = arr[start];
+            arr[start] = arr[end];
+            arr[end] = temp;
+            start++;
+            end--;
+        }
+
+        System.out.print("\nReversed Elements and Array: ");
+        for (String str : arr) {
+            System.out.print(str + " ");
+        }
+    }
+}
+
+        
+
+  
